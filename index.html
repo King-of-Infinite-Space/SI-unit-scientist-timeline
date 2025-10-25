@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SI Unit Eponyms Timeline</title>
+    <meta
+      name="description"
+      content="A timeline of scientists whose names are honored as SI units."
+    />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='.9em' font-size='90' text-anchor='middle'>🅰️</text></svg>"
+    />
+    <link rel="stylesheet/less" type="text/css" href="src/style.less" />
+    <script src="https://cdn.jsdelivr.net/npm/less@2.5.3/dist/less.min.js"></script>
+
+    <script src="https://d3js.org/d3.v3.min.js" charset="utf-8"></script>
+  </head>
+  <body class="loading">
+    <div id="container">
+      <header id="intro">
+        <h1>SI Unit Eponyms Timeline</h1>
+        <p>
+          <span class="people-count">...</span> scientists ordered by year of birth.
+          Colors represent birthplace in modern countries.
+          Click a name to learn more.
+        </p>
+      </header>
+      <div id="content">
+        <div id="ruler">
+          <svg></svg>
+        </div>
+        <svg id="chart"></svg>
+        <div class="loading-message">Loading...</div>
+      </div>
+    </div>
+
+    <script src="src/main.js"></script>
+  </body>
+</html>

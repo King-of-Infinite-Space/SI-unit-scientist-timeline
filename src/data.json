@@ -1,0 +1,209 @@
+{
+  "people": [
+    {
+      "name": "Blaise Pascal",
+      "from": 1623,
+      "to": 1662,
+      "country": "France",
+      "link": "https://en.wikipedia.org/wiki/Blaise_Pascal",
+      "unit": "pascal (Pa) - pressure",
+      "unitLink": "https://en.wikipedia.org/wiki/Pascal_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Pressure"
+    },
+    {
+      "name": "Isaac Newton",
+      "from": 1642,
+      "to": 1726,
+      "country": "United Kingdom",
+      "link": "https://en.wikipedia.org/wiki/Isaac_Newton",
+      "unit": "newton (N) - force",
+      "unitLink": "https://en.wikipedia.org/wiki/Newton_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Force"
+    },
+    {
+      "name": "Anders Celsius",
+      "from": 1701,
+      "to": 1744,
+      "country": "Sweden",
+      "link": "https://en.wikipedia.org/wiki/Anders_Celsius",
+      "unit": "degree Celsius (°C) - temperature",
+      "unitLink": "https://en.wikipedia.org/wiki/Celsius",
+      "quantityLink": "https://en.wikipedia.org/wiki/Temperature"
+    },
+    {
+      "name": "Charles-Augustin de Coulomb",
+      "from": 1736,
+      "to": 1806,
+      "country": "France",
+      "link": "https://en.wikipedia.org/wiki/Charles-Augustin_de_Coulomb",
+      "unit": "coulomb (C) - electric charge",
+      "unitLink": "https://en.wikipedia.org/wiki/Coulomb_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Electric_charge"
+    },
+    {
+      "name": "James Watt",
+      "from": 1736,
+      "to": 1819,
+      "country": "United Kingdom",
+      "link": "https://en.wikipedia.org/wiki/James_Watt",
+      "type": "invention",
+      "unit": "watt (W) - power",
+      "unitLink": "https://en.wikipedia.org/wiki/Watt_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Power"
+    },
+    {
+      "name": "Alessandro Volta",
+      "from": 1745,
+      "to": 1827,
+      "country": "Italy",
+      "link": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+      "unit": "volt (V) - electric potential",
+      "unitLink": "https://en.wikipedia.org/wiki/Volt_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Electric_potential"
+    },
+    {
+      "name": "André-Marie Ampère",
+      "from": 1775,
+      "to": 1836,
+      "country": "France",
+      "link": "https://en.wikipedia.org/wiki/André-Marie_Ampère",
+      "unit": "ampere (A) - electric current",
+      "unitLink": "https://en.wikipedia.org/wiki/Ampere_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Electric_current"
+    },
+    {
+      "name": "Georg Ohm",
+      "from": 1789,
+      "to": 1854,
+      "country": "Germany",
+      "link": "https://en.wikipedia.org/wiki/Georg_Ohm",
+      "unit": "ohm (Ω) - electrical resistance",
+      "unitLink": "https://en.wikipedia.org/wiki/Ohm_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Electrical_resistance"
+    },
+    {
+      "name": "Michael Faraday",
+      "from": 1791,
+      "to": 1867,
+      "country": "United Kingdom",
+      "link": "https://en.wikipedia.org/wiki/Michael_Faraday",
+      "unit": "farad (F) - capacitance",
+      "unitLink": "https://en.wikipedia.org/wiki/Farad_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Capacitance"
+    },
+    {
+      "name": "Joseph Henry",
+      "from": 1797,
+      "to": 1878,
+      "country": "United States",
+      "link": "https://en.wikipedia.org/wiki/Joseph_Henry",
+      "unit": "henry (H) - inductance",
+      "unitLink": "https://en.wikipedia.org/wiki/Henry_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Inductance"
+    },
+    {
+      "name": "Wilhelm Eduard Weber",
+      "from": 1804,
+      "to": 1891,
+      "country": "Germany",
+      "link": "https://en.wikipedia.org/wiki/Wilhelm_Eduard_Weber",
+      "unit": "weber (Wb) - magnetic flux",
+      "unitLink": "https://en.wikipedia.org/wiki/Weber_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Magnetic_flux"
+    },
+    {
+      "name": "Werner von Siemens",
+      "from": 1816,
+      "to": 1892,
+      "country": "Germany",
+      "link": "https://en.wikipedia.org/wiki/Werner_von_Siemens",
+      "type": "invention",
+      "unit": "siemens (S) - electrical conductance",
+      "unitLink": "https://en.wikipedia.org/wiki/Siemens_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Electrical_conductance"
+    },
+    {
+      "name": "James Prescott Joule",
+      "from": 1818,
+      "to": 1889,
+      "country": "United Kingdom",
+      "link": "https://en.wikipedia.org/wiki/James_Prescott_Joule",
+      "unit": "joule (J) - energy, work, heat",
+      "unitLink": "https://en.wikipedia.org/wiki/Joule_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Energy"
+    },
+    {
+      "name": "William Thomson, 1st Baron Kelvin",
+      "from": 1824,
+      "to": 1907,
+      "country": "United Kingdom",
+      "link": "https://en.wikipedia.org/wiki/William_Thomson,_1st_Baron_Kelvin",
+      "unit": "kelvin (K) - thermodynamic temperature",
+      "unitLink": "https://en.wikipedia.org/wiki/Kelvin_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Thermodynamic_temperature"
+    },
+    {
+      "name": "Henri Becquerel",
+      "from": 1852,
+      "to": 1908,
+      "country": "France",
+      "link": "https://en.wikipedia.org/wiki/Henri_Becquerel",
+      "unit": "becquerel (Bq) - radioactivity",
+      "unitLink": "https://en.wikipedia.org/wiki/Becquerel_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Radioactivity"
+    },
+    {
+      "name": "Nikola Tesla",
+      "from": 1856,
+      "to": 1943,
+      "country": "Croatia",
+      "link": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "type": "invention",
+      "unit": "tesla (T) - magnetic flux density",
+      "unitLink": "https://en.wikipedia.org/wiki/Tesla_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Magnetic_flux_density"
+    },
+    {
+      "name": "Heinrich Hertz",
+      "from": 1857,
+      "to": 1894,
+      "country": "Germany",
+      "link": "https://en.wikipedia.org/wiki/Heinrich_Hertz",
+      "unit": "hertz (Hz) - frequency",
+      "unitLink": "https://en.wikipedia.org/wiki/Hertz_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Frequency"
+    },
+    {
+      "name": "Rolf Sievert",
+      "from": 1896,
+      "to": 1966,
+      "country": "Sweden",
+      "link": "https://en.wikipedia.org/wiki/Rolf_Sievert",
+      "unit": "sievert (Sv) - radiation dose equivalent",
+      "unitLink": "https://en.wikipedia.org/wiki/Sievert_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Radiation_dose_equivalent"
+    },
+    {
+      "name": "Louis Harold Gray",
+      "from": 1905,
+      "to": 1965,
+      "country": "United Kingdom",
+      "link": "https://en.wikipedia.org/wiki/Louis_Harold_Gray",
+      "unit": "gray (Gy) - absorbed dose of radiation",
+      "unitLink": "https://en.wikipedia.org/wiki/Gray_(unit)",
+      "quantityLink": "https://en.wikipedia.org/wiki/Absorbed_dose"
+    }
+  ],
+  "legendKey": "country",
+  "legendColors": {
+    "France": "lch(75% 35 280)",
+    "United Kingdom": "lch(75% 35 20)",
+    "Sweden": "lch(75% 35 240)",
+    "Germany": "lch(75% 35 80)",
+    "Italy": "lch(75% 35 140)",
+    "United States": "lch(75% 35 260)",
+    "Croatia": "lch(75% 35 330)"
+  },
+  "minYear": 1610,
+  "maxYear": 1970
+}
